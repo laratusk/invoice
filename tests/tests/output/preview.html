@@ -1,0 +1,2266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>laratusk/invoice — Preview</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, sans-serif; background: #f1f5f9; min-height: 100vh; }
+  header { background: #0f172a; color: #f8fafc; padding: 14px 24px; display: flex; align-items: center; gap: 12px; }
+  header h1 { font-size: 15px; font-weight: 600; letter-spacing: .01em; }
+  header span { font-size: 12px; color: #64748b; }
+  .tabs { display: flex; gap: 4px; padding: 16px 24px 0; flex-wrap: wrap; }
+  .tab { background: #e2e8f0; border: none; border-radius: 8px 8px 0 0; padding: 8px 18px; font-size: 13px; cursor: pointer; color: #475569; font-weight: 500; transition: background .15s; }
+  .tab:hover { background: #cbd5e1; }
+  .tab.active { background: #fff; color: #0f172a; box-shadow: 0 -1px 0 0 #e2e8f0; }
+  .panels { padding: 0 24px 32px; }
+  .panel { display: none; background: white; border-radius: 0 8px 8px 8px; padding: 32px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .panel.active { display: block; }
+  .panel svg { display: block; max-width: 100%; height: auto; }
+</style>
+</head>
+<body>
+<header>
+  <h1>laratusk/invoice</h1>
+  <span>Browser Preview</span>
+</header>
+<div class="tabs"><button class="tab active" onclick="show('sample-0', this)">Invoice</button><button class="tab" onclick="show('sample-1', this)">Receipt</button><button class="tab" onclick="show('sample-2', this)">Refund</button><button class="tab" onclick="show('sample-3', this)">Full Featured</button><button class="tab" onclick="show('sample-4', this)">Per-Item Tax & Discount</button></div>
+<div class="panels"><div id="sample-0" class="panel active"><?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="595"
+     height="842"
+     viewBox="0 0 595 842"
+     font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect width="595" height="842" fill="white"/>
+  <text
+  x="40.000"
+  y="68.392"
+  font-size="26"
+  fill="#4f46e5"
+  font-weight="bold"
+  text-anchor="start"
+>Invoice</text>
+                            <text
+  x="40.000"
+  y="98.228"
+  font-size="9"
+  fill="#888888"
+>Invoice number</text>
+<text
+  x="338.700"
+  y="98.228"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>INV-00042</text>
+                                        <text
+  x="40.000"
+  y="113.828"
+  font-size="9"
+  fill="#888888"
+>Payment method</text>
+<text
+  x="338.700"
+  y="113.828"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>Bank Transfer</text>
+                                        <text
+  x="40.000"
+  y="129.428"
+  font-size="9"
+  fill="#888888"
+>Date of issue</text>
+<text
+  x="338.700"
+  y="129.428"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>April 8, 2026</text>
+                                        <text
+  x="40.000"
+  y="145.028"
+  font-size="9"
+  fill="#888888"
+>Date due</text>
+<text
+  x="338.700"
+  y="145.028"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>April 22, 2026</text>
+
+        <line
+  x1="40.000"
+  y1="174.800"
+  x2="555.000"
+  y2="174.800"
+  stroke="#e0e0e0"
+  stroke-width="0.5"
+/>
+    
+    
+    <text
+  x="40.000"
+  y="203.990"
+  font-size="7.5"
+  fill="#aaaaaa"
+  font-weight="bold"
+  text-anchor="start"
+>FROM</text>
+                            <text
+  x="40.000"
+  y="223.220"
+  font-size="10"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="start"
+>Acme Software LLC</text>
+                                        <text
+  x="40.000"
+  y="238.582"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>123 Tech Street</text>
+                            <text
+  x="40.000"
+  y="251.482"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>San Francisco, CA, 94105</text>
+                            <text
+  x="40.000"
+  y="264.382"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>United States</text>
+                                        <text
+  x="40.000"
+  y="277.282"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>billing@acme.io</text>
+
+        <text
+  x="297.500"
+  y="203.990"
+  font-size="7.5"
+  fill="#aaaaaa"
+  font-weight="bold"
+  text-anchor="start"
+>BILL TO</text>
+                            <text
+  x="297.500"
+  y="223.220"
+  font-size="10"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="start"
+>John Doe</text>
+                                        <text
+  x="297.500"
+  y="238.582"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>456 Market Ave, New York, NY 10001</text>
+                                        <text
+  x="297.500"
+  y="251.482"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>john@example.com</text>
+
+        <line
+  x1="40.000"
+  y1="300.900"
+  x2="555.000"
+  y2="300.900"
+  stroke="#e0e0e0"
+  stroke-width="0.5"
+/>
+    
+    
+        <text
+  x="40.000"
+  y="330.096"
+  font-size="13"
+  fill="#222222"
+  font-weight="bold"
+  text-anchor="start"
+>$1,332.00 due on April 22, 2026</text>
+
+    
+    
+    <rect
+  x="40.000"
+  y="354.100"
+  width="515.000"
+  height="44"
+  fill="transparent"
+/>
+<text
+  x="48.000"
+  y="383.140"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="start"
+>Description</text>
+<text
+  x="297.500"
+  y="383.140"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="middle"
+>Qty</text>
+<text
+  x="392.500"
+  y="383.140"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="end"
+>Unit Price</text>
+<text
+  x="464.600"
+  y="383.140"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="end"
+>Tax</text>
+<text
+  x="547.000"
+  y="383.140"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="end"
+>Amount</text>
+<line
+  x1="40.000"
+  y1="398.100"
+  x2="555.000"
+  y2="398.100"
+  stroke="#cccccc" stroke-width="0.5"
+/>
+<clipPath id="c1915013940">
+  <rect x="40.000" y="398.100" width="231.750" height="44.000"/>
+</clipPath>
+<text
+  x="48.000"
+  y="416.700"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="start"
+  clip-path="url(#c1915013940)"
+>Laravel Package Development</text>
+<text
+  x="48.000"
+  y="428.400"
+  font-size="8"
+  fill="#888888"
+  font-weight="normal"
+  text-anchor="start"
+  clip-path="url(#c1915013940)"
+>Custom invoice SVG/PDF package</text>
+
+                <clipPath id="c2217065541">
+  <rect x="271.750" y="398.100" width="51.500" height="44.000"/>
+</clipPath>
+<text
+  x="297.500"
+  y="423.250"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="middle"
+  clip-path="url(#c2217065541)"
+>1</text>
+
+                <clipPath id="c583172657">
+  <rect x="323.250" y="398.100" width="77.250" height="44.000"/>
+</clipPath>
+<text
+  x="392.500"
+  y="423.250"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="end"
+  clip-path="url(#c583172657)"
+>$800.00</text>
+
+                
+                                                        <clipPath id="c498326913">
+  <rect x="400.500" y="398.100" width="72.100" height="44.000"/>
+</clipPath>
+<text
+  x="464.600"
+  y="423.250"
+  font-size="9"
+  fill="#557799"
+  font-weight="normal"
+  text-anchor="end"
+  clip-path="url(#c498326913)"
+>11%</text>
+                
+                <clipPath id="c3765564643">
+  <rect x="472.600" y="398.100" width="82.400" height="44.000"/>
+</clipPath>
+<text
+  x="547.000"
+  y="423.250"
+  font-size="9"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="end"
+  clip-path="url(#c3765564643)"
+>$800.00</text>
+<line
+  x1="40.000"
+  y1="442.100"
+  x2="555.000"
+  y2="442.100"
+  stroke="#eeeeee" stroke-width="0.5"
+/>
+                    <rect
+  x="40.000"
+  y="442.100"
+  width="515.000"
+  height="44"
+  fill="#f9f9f9"
+/>
+<clipPath id="c1073302063">
+  <rect x="40.000" y="442.100" width="231.750" height="44.000"/>
+</clipPath>
+<text
+  x="48.000"
+  y="460.700"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="start"
+  clip-path="url(#c1073302063)"
+>API Integration</text>
+<text
+  x="48.000"
+  y="472.400"
+  font-size="8"
+  fill="#888888"
+  font-weight="normal"
+  text-anchor="start"
+  clip-path="url(#c1073302063)"
+>REST API wiring and authentication layer</text>
+
+                <clipPath id="c3388489054">
+  <rect x="271.750" y="442.100" width="51.500" height="44.000"/>
+</clipPath>
+<text
+  x="297.500"
+  y="467.250"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="middle"
+  clip-path="url(#c3388489054)"
+>2</text>
+
+                <clipPath id="c1864303402">
+  <rect x="323.250" y="442.100" width="77.250" height="44.000"/>
+</clipPath>
+<text
+  x="392.500"
+  y="467.250"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="end"
+  clip-path="url(#c1864303402)"
+>$200.00</text>
+
+                
+                                                        <clipPath id="c1349409946">
+  <rect x="400.500" y="442.100" width="72.100" height="44.000"/>
+</clipPath>
+<text
+  x="464.600"
+  y="467.250"
+  font-size="9"
+  fill="#557799"
+  font-weight="normal"
+  text-anchor="end"
+  clip-path="url(#c1349409946)"
+>11%</text>
+                
+                <clipPath id="c2913760760">
+  <rect x="472.600" y="442.100" width="82.400" height="44.000"/>
+</clipPath>
+<text
+  x="547.000"
+  y="467.250"
+  font-size="9"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="end"
+  clip-path="url(#c2913760760)"
+>$400.00</text>
+<line
+  x1="40.000"
+  y1="486.100"
+  x2="555.000"
+  y2="486.100"
+  stroke="#eeeeee" stroke-width="0.5"
+/>
+<line
+  x1="40.000"
+  y1="486.100"
+  x2="555.000"
+  y2="486.100"
+  stroke="#cccccc" stroke-width="0.5"
+/>
+
+    
+    
+    <text
+  x="323.250"
+  y="513.928"
+  font-size="9"
+  fill="#444444"
+>Subtotal</text>
+<text
+  x="555.000"
+  y="513.928"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>$1,200.00</text>
+
+            
+                                        
+                            <text
+  x="323.250"
+  y="529.528"
+  font-size="9"
+  fill="#777777"
+>Tax Base</text>
+<text
+  x="555.000"
+  y="529.528"
+  font-size="9"
+  fill="#777777"
+  font-weight="normal"
+  text-anchor="end"
+>$1,200.00</text>
+                                                            <text
+  x="323.250"
+  y="545.128"
+  font-size="9"
+  fill="#557799"
+>VAT (11%)</text>
+<text
+  x="555.000"
+  y="545.128"
+  font-size="9"
+  fill="#557799"
+  font-weight="normal"
+  text-anchor="end"
+>$132.00</text>
+                                                
+            <line
+  x1="323.250"
+  y1="550.900"
+  x2="555.000"
+  y2="550.900"
+  stroke="#333333"
+  stroke-width="0.75"
+/>
+
+            <text
+  x="323.250"
+  y="571.004"
+  font-size="12"
+  fill="#222222"
+>Total</text>
+<text
+  x="555.000"
+  y="571.004"
+  font-size="12"
+  fill="#222222"
+  font-weight="bold"
+  text-anchor="end"
+>$1,332.00</text>
+
+    
+                    <line
+  x1="40.000"
+  y1="609.700"
+  x2="555.000"
+  y2="609.700"
+  stroke="#eeeeee"
+  stroke-width="0.5"
+/>
+                <text
+  x="40.000"
+  y="629.436"
+  font-size="8"
+  fill="#999999"
+  font-weight="normal"
+  text-anchor="start"
+>Payment via bank transfer. Please include invoice number in the reference.</text>
+</svg>
+</div><div id="sample-1" class="panel"><?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="595"
+     height="842"
+     viewBox="0 0 595 842"
+     font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect width="595" height="842" fill="white"/>
+  <text
+  x="40.000"
+  y="68.392"
+  font-size="26"
+  fill="#16a34a"
+  font-weight="bold"
+  text-anchor="start"
+>Receipt</text>
+                            <text
+  x="40.000"
+  y="98.228"
+  font-size="9"
+  fill="#888888"
+>Invoice number</text>
+<text
+  x="338.700"
+  y="98.228"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>RCP-0001</text>
+                                        <text
+  x="40.000"
+  y="113.828"
+  font-size="9"
+  fill="#888888"
+>Payment method</text>
+<text
+  x="338.700"
+  y="113.828"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>Visa •••• 4242</text>
+                                        <text
+  x="40.000"
+  y="129.428"
+  font-size="9"
+  fill="#888888"
+>Date of issue</text>
+<text
+  x="338.700"
+  y="129.428"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>April 1, 2026</text>
+
+        <line
+  x1="40.000"
+  y1="159.200"
+  x2="555.000"
+  y2="159.200"
+  stroke="#e0e0e0"
+  stroke-width="0.5"
+/>
+    
+    
+    <text
+  x="40.000"
+  y="188.390"
+  font-size="7.5"
+  fill="#aaaaaa"
+  font-weight="bold"
+  text-anchor="start"
+>FROM</text>
+                            <text
+  x="40.000"
+  y="207.620"
+  font-size="10"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="start"
+>Acme LLC</text>
+                                        <text
+  x="40.000"
+  y="222.982"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>San Francisco, CA</text>
+                                        <text
+  x="40.000"
+  y="235.882"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>billing@acme.io</text>
+
+        <text
+  x="297.500"
+  y="188.390"
+  font-size="7.5"
+  fill="#aaaaaa"
+  font-weight="bold"
+  text-anchor="start"
+>BILL TO</text>
+                            <text
+  x="297.500"
+  y="207.620"
+  font-size="10"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="start"
+>Jane Smith</text>
+                                                    <text
+  x="297.500"
+  y="222.982"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>jane@example.com</text>
+
+        <line
+  x1="40.000"
+  y1="259.500"
+  x2="555.000"
+  y2="259.500"
+  stroke="#e0e0e0"
+  stroke-width="0.5"
+/>
+    
+    
+        <text
+  x="40.000"
+  y="288.696"
+  font-size="13"
+  fill="#222222"
+  font-weight="bold"
+  text-anchor="start"
+>$500.00 paid</text>
+
+    
+    
+    <rect
+  x="40.000"
+  y="312.700"
+  width="515.000"
+  height="44"
+  fill="transparent"
+/>
+<text
+  x="48.000"
+  y="341.740"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="start"
+>Description</text>
+<text
+  x="354.150"
+  y="341.740"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="middle"
+>Qty</text>
+<text
+  x="469.750"
+  y="341.740"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="end"
+>Unit Price</text>
+<text
+  x="547.000"
+  y="341.740"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="end"
+>Amount</text>
+<line
+  x1="40.000"
+  y1="356.700"
+  x2="555.000"
+  y2="356.700"
+  stroke="#cccccc" stroke-width="0.5"
+/>
+<clipPath id="c3675258035">
+  <rect x="40.000" y="356.700" width="283.250" height="44.000"/>
+</clipPath>
+<text
+  x="48.000"
+  y="375.300"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="start"
+  clip-path="url(#c3675258035)"
+>Consulting</text>
+<text
+  x="48.000"
+  y="387.000"
+  font-size="8"
+  fill="#888888"
+  font-weight="normal"
+  text-anchor="start"
+  clip-path="url(#c3675258035)"
+>1-hour strategy session</text>
+
+                <clipPath id="c2347349430">
+  <rect x="323.250" y="356.700" width="61.800" height="44.000"/>
+</clipPath>
+<text
+  x="354.150"
+  y="381.850"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="middle"
+  clip-path="url(#c2347349430)"
+>1</text>
+
+                <clipPath id="c645765640">
+  <rect x="385.050" y="356.700" width="92.700" height="44.000"/>
+</clipPath>
+<text
+  x="469.750"
+  y="381.850"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="end"
+  clip-path="url(#c645765640)"
+>$500.00</text>
+
+                
+                
+                <clipPath id="c3475856997">
+  <rect x="477.750" y="356.700" width="77.250" height="44.000"/>
+</clipPath>
+<text
+  x="547.000"
+  y="381.850"
+  font-size="9"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="end"
+  clip-path="url(#c3475856997)"
+>$500.00</text>
+<line
+  x1="40.000"
+  y1="400.700"
+  x2="555.000"
+  y2="400.700"
+  stroke="#eeeeee" stroke-width="0.5"
+/>
+<line
+  x1="40.000"
+  y1="400.700"
+  x2="555.000"
+  y2="400.700"
+  stroke="#cccccc" stroke-width="0.5"
+/>
+
+    
+    
+    <text
+  x="323.250"
+  y="428.528"
+  font-size="9"
+  fill="#444444"
+>Subtotal</text>
+<text
+  x="555.000"
+  y="428.528"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>$500.00</text>
+
+            
+                                        
+            
+            <line
+  x1="323.250"
+  y1="434.300"
+  x2="555.000"
+  y2="434.300"
+  stroke="#333333"
+  stroke-width="0.75"
+/>
+
+            <text
+  x="323.250"
+  y="454.404"
+  font-size="12"
+  fill="#222222"
+>Total</text>
+<text
+  x="555.000"
+  y="454.404"
+  font-size="12"
+  fill="#222222"
+  font-weight="bold"
+  text-anchor="end"
+>$500.00</text>
+</svg>
+</div><div id="sample-2" class="panel"><?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="595"
+     height="842"
+     viewBox="0 0 595 842"
+     font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect width="595" height="842" fill="white"/>
+  <text
+  x="40.000"
+  y="68.392"
+  font-size="26"
+  fill="#dc2626"
+  font-weight="bold"
+  text-anchor="start"
+>Refund</text>
+                            <text
+  x="40.000"
+  y="98.228"
+  font-size="9"
+  fill="#888888"
+>Invoice number</text>
+<text
+  x="338.700"
+  y="98.228"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>REF-0010</text>
+                                                    <text
+  x="40.000"
+  y="113.828"
+  font-size="9"
+  fill="#888888"
+>Date of issue</text>
+<text
+  x="338.700"
+  y="113.828"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>April 5, 2026</text>
+
+        <line
+  x1="40.000"
+  y1="143.600"
+  x2="555.000"
+  y2="143.600"
+  stroke="#e0e0e0"
+  stroke-width="0.5"
+/>
+    
+    
+    <text
+  x="40.000"
+  y="172.790"
+  font-size="7.5"
+  fill="#aaaaaa"
+  font-weight="bold"
+  text-anchor="start"
+>FROM</text>
+                            <text
+  x="40.000"
+  y="192.020"
+  font-size="10"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="start"
+>Acme LLC</text>
+
+        <text
+  x="297.500"
+  y="172.790"
+  font-size="7.5"
+  fill="#aaaaaa"
+  font-weight="bold"
+  text-anchor="start"
+>BILL TO</text>
+                            <text
+  x="297.500"
+  y="192.020"
+  font-size="10"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="start"
+>Bob Builder</text>
+
+        <line
+  x1="40.000"
+  y1="218.100"
+  x2="555.000"
+  y2="218.100"
+  stroke="#e0e0e0"
+  stroke-width="0.5"
+/>
+    
+    
+        <text
+  x="40.000"
+  y="247.296"
+  font-size="13"
+  fill="#222222"
+  font-weight="bold"
+  text-anchor="start"
+>$300.00 refunded</text>
+
+    
+    
+    <rect
+  x="40.000"
+  y="271.300"
+  width="515.000"
+  height="28"
+  fill="transparent"
+/>
+<text
+  x="48.000"
+  y="289.780"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="start"
+>Description</text>
+<text
+  x="354.150"
+  y="289.780"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="middle"
+>Qty</text>
+<text
+  x="469.750"
+  y="289.780"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="end"
+>Unit Price</text>
+<text
+  x="547.000"
+  y="289.780"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="end"
+>Amount</text>
+<line
+  x1="40.000"
+  y1="299.300"
+  x2="555.000"
+  y2="299.300"
+  stroke="#cccccc" stroke-width="0.5"
+/>
+<clipPath id="c2693327263">
+  <rect x="40.000" y="299.300" width="283.250" height="28.000"/>
+</clipPath>
+<text
+  x="48.000"
+  y="316.450"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="start"
+  clip-path="url(#c2693327263)"
+>Plugin License</text>
+
+                <clipPath id="c4033781914">
+  <rect x="323.250" y="299.300" width="61.800" height="28.000"/>
+</clipPath>
+<text
+  x="354.150"
+  y="316.450"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="middle"
+  clip-path="url(#c4033781914)"
+>1</text>
+
+                <clipPath id="c1576701732">
+  <rect x="385.050" y="299.300" width="92.700" height="28.000"/>
+</clipPath>
+<text
+  x="469.750"
+  y="316.450"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="end"
+  clip-path="url(#c1576701732)"
+>$300.00</text>
+
+                
+                
+                <clipPath id="c3031059273">
+  <rect x="477.750" y="299.300" width="77.250" height="28.000"/>
+</clipPath>
+<text
+  x="547.000"
+  y="316.450"
+  font-size="9"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="end"
+  clip-path="url(#c3031059273)"
+>$300.00</text>
+<line
+  x1="40.000"
+  y1="327.300"
+  x2="555.000"
+  y2="327.300"
+  stroke="#eeeeee" stroke-width="0.5"
+/>
+<line
+  x1="40.000"
+  y1="327.300"
+  x2="555.000"
+  y2="327.300"
+  stroke="#cccccc" stroke-width="0.5"
+/>
+
+    
+    
+    <text
+  x="323.250"
+  y="355.128"
+  font-size="9"
+  fill="#444444"
+>Subtotal</text>
+<text
+  x="555.000"
+  y="355.128"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>$300.00</text>
+
+            
+                                        
+            
+            <line
+  x1="323.250"
+  y1="360.900"
+  x2="555.000"
+  y2="360.900"
+  stroke="#333333"
+  stroke-width="0.75"
+/>
+
+            <text
+  x="323.250"
+  y="381.004"
+  font-size="12"
+  fill="#222222"
+>Total</text>
+<text
+  x="555.000"
+  y="381.004"
+  font-size="12"
+  fill="#222222"
+  font-weight="bold"
+  text-anchor="end"
+>$300.00</text>
+
+                            <text
+  x="323.250"
+  y="397.528"
+  font-size="9"
+  fill="#cc3333"
+>Total refunded</text>
+<text
+  x="555.000"
+  y="397.528"
+  font-size="9"
+  fill="#cc3333"
+  font-weight="normal"
+  text-anchor="end"
+>$300.00</text>
+
+    
+    
+    
+                    <line
+  x1="40.000"
+  y1="426.300"
+  x2="555.000"
+  y2="426.300"
+  stroke="#e0e0e0"
+  stroke-width="0.5"
+/>
+                <text
+  x="40.000"
+  y="449.128"
+  font-size="9"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="start"
+>Refund instructions</text>
+        <text
+  x="40.000"
+  y="465.182"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>Your refund has been processed. Please allow 5–10 business days for the funds to appear in your account.
+            Contact us if you</text>
+<text
+  x="40.000"
+  y="477.082"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>have any questions regarding this refund.</text>
+</svg>
+</div><div id="sample-3" class="panel"><?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="595"
+     height="842"
+     viewBox="0 0 595 842"
+     font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect width="595" height="842" fill="white"/>
+  <text
+  x="40.000"
+  y="68.392"
+  font-size="26"
+  fill="#0891b2"
+  font-weight="bold"
+  text-anchor="start"
+>Invoice</text>
+                            <text
+  x="40.000"
+  y="98.228"
+  font-size="9"
+  fill="#888888"
+>Invoice number</text>
+<text
+  x="338.700"
+  y="98.228"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>INV-2026-007</text>
+                                        <text
+  x="40.000"
+  y="113.828"
+  font-size="9"
+  fill="#888888"
+>Payment method</text>
+<text
+  x="338.700"
+  y="113.828"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>Visa •••• 2523</text>
+                                        <text
+  x="40.000"
+  y="129.428"
+  font-size="9"
+  fill="#888888"
+>Date of issue</text>
+<text
+  x="338.700"
+  y="129.428"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>April 8, 2026</text>
+                                        <text
+  x="40.000"
+  y="145.028"
+  font-size="9"
+  fill="#888888"
+>Date due</text>
+<text
+  x="338.700"
+  y="145.028"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>May 8, 2026</text>
+
+        <line
+  x1="40.000"
+  y1="174.800"
+  x2="555.000"
+  y2="174.800"
+  stroke="#e0e0e0"
+  stroke-width="0.5"
+/>
+    
+    
+    <text
+  x="40.000"
+  y="203.990"
+  font-size="7.5"
+  fill="#aaaaaa"
+  font-weight="bold"
+  text-anchor="start"
+>FROM</text>
+                            <text
+  x="40.000"
+  y="223.220"
+  font-size="10"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="start"
+>Red Studio Inc.</text>
+                                        <text
+  x="40.000"
+  y="238.582"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>123 Main St</text>
+                            <text
+  x="40.000"
+  y="251.482"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>Dublin</text>
+                            <text
+  x="40.000"
+  y="264.382"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>Ireland</text>
+                                        <text
+  x="40.000"
+  y="277.282"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>hello@redstudio.dev</text>
+
+        <text
+  x="297.500"
+  y="203.990"
+  font-size="7.5"
+  fill="#aaaaaa"
+  font-weight="bold"
+  text-anchor="start"
+>BILL TO</text>
+                            <text
+  x="297.500"
+  y="223.220"
+  font-size="10"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="start"
+>Global Ventures Ltd</text>
+                                        <text
+  x="297.500"
+  y="238.582"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>1 Corporate Plaza, Chicago, IL 60601</text>
+                                        <text
+  x="297.500"
+  y="251.482"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>ap@globalventures.com</text>
+                                        <text
+  x="297.500"
+  y="264.382"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>PO Number: PO-2026-555</text>
+
+        <line
+  x1="40.000"
+  y1="300.900"
+  x2="555.000"
+  y2="300.900"
+  stroke="#e0e0e0"
+  stroke-width="0.5"
+/>
+    
+    
+        <text
+  x="40.000"
+  y="330.096"
+  font-size="13"
+  fill="#222222"
+  font-weight="bold"
+  text-anchor="start"
+>$2,562.00 due on May 8, 2026</text>
+
+    
+    
+    <rect
+  x="40.000"
+  y="354.100"
+  width="515.000"
+  height="44"
+  fill="transparent"
+/>
+<text
+  x="48.000"
+  y="383.140"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="start"
+>Description</text>
+<text
+  x="297.500"
+  y="383.140"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="middle"
+>Qty</text>
+<text
+  x="392.500"
+  y="383.140"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="end"
+>Unit Price</text>
+<text
+  x="464.600"
+  y="383.140"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="end"
+>Tax</text>
+<text
+  x="547.000"
+  y="383.140"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="end"
+>Amount</text>
+<line
+  x1="40.000"
+  y1="398.100"
+  x2="555.000"
+  y2="398.100"
+  stroke="#cccccc" stroke-width="0.5"
+/>
+<clipPath id="c1915013940">
+  <rect x="40.000" y="398.100" width="231.750" height="44.000"/>
+</clipPath>
+<text
+  x="48.000"
+  y="416.700"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="start"
+  clip-path="url(#c1915013940)"
+>UX Design — Phase 1</text>
+<text
+  x="48.000"
+  y="428.400"
+  font-size="8"
+  fill="#888888"
+  font-weight="normal"
+  text-anchor="start"
+  clip-path="url(#c1915013940)"
+>Wireframes, user flows, and prototype</text>
+
+                <clipPath id="c2217065541">
+  <rect x="271.750" y="398.100" width="51.500" height="44.000"/>
+</clipPath>
+<text
+  x="297.500"
+  y="423.250"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="middle"
+  clip-path="url(#c2217065541)"
+>1</text>
+
+                <clipPath id="c583172657">
+  <rect x="323.250" y="398.100" width="77.250" height="44.000"/>
+</clipPath>
+<text
+  x="392.500"
+  y="423.250"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="end"
+  clip-path="url(#c583172657)"
+>$1,500.00</text>
+
+                
+                                                        <clipPath id="c498326913">
+  <rect x="400.500" y="398.100" width="72.100" height="44.000"/>
+</clipPath>
+<text
+  x="464.600"
+  y="423.250"
+  font-size="9"
+  fill="#557799"
+  font-weight="normal"
+  text-anchor="end"
+  clip-path="url(#c498326913)"
+>5%</text>
+                
+                <clipPath id="c3765564643">
+  <rect x="472.600" y="398.100" width="82.400" height="44.000"/>
+</clipPath>
+<text
+  x="547.000"
+  y="423.250"
+  font-size="9"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="end"
+  clip-path="url(#c3765564643)"
+>$1,500.00</text>
+<line
+  x1="40.000"
+  y1="442.100"
+  x2="555.000"
+  y2="442.100"
+  stroke="#eeeeee" stroke-width="0.5"
+/>
+                    <rect
+  x="40.000"
+  y="442.100"
+  width="515.000"
+  height="44"
+  fill="#f9f9f9"
+/>
+<clipPath id="c1073302063">
+  <rect x="40.000" y="442.100" width="231.750" height="44.000"/>
+</clipPath>
+<text
+  x="48.000"
+  y="460.700"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="start"
+  clip-path="url(#c1073302063)"
+>Frontend Development</text>
+<text
+  x="48.000"
+  y="472.400"
+  font-size="8"
+  fill="#888888"
+  font-weight="normal"
+  text-anchor="start"
+  clip-path="url(#c1073302063)"
+>React + Tailwind implementation</text>
+
+                <clipPath id="c3388489054">
+  <rect x="271.750" y="442.100" width="51.500" height="44.000"/>
+</clipPath>
+<text
+  x="297.500"
+  y="467.250"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="middle"
+  clip-path="url(#c3388489054)"
+>3</text>
+
+                <clipPath id="c1864303402">
+  <rect x="323.250" y="442.100" width="77.250" height="44.000"/>
+</clipPath>
+<text
+  x="392.500"
+  y="467.250"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="end"
+  clip-path="url(#c1864303402)"
+>$400.00</text>
+
+                
+                                                        <clipPath id="c1349409946">
+  <rect x="400.500" y="442.100" width="72.100" height="44.000"/>
+</clipPath>
+<text
+  x="464.600"
+  y="467.250"
+  font-size="9"
+  fill="#557799"
+  font-weight="normal"
+  text-anchor="end"
+  clip-path="url(#c1349409946)"
+>5%</text>
+                
+                <clipPath id="c2913760760">
+  <rect x="472.600" y="442.100" width="82.400" height="44.000"/>
+</clipPath>
+<text
+  x="547.000"
+  y="467.250"
+  font-size="9"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="end"
+  clip-path="url(#c2913760760)"
+>$1,200.00</text>
+<line
+  x1="40.000"
+  y1="486.100"
+  x2="555.000"
+  y2="486.100"
+  stroke="#eeeeee" stroke-width="0.5"
+/>
+                    <clipPath id="c1915116875">
+  <rect x="40.000" y="486.100" width="231.750" height="44.000"/>
+</clipPath>
+<text
+  x="48.000"
+  y="504.700"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="start"
+  clip-path="url(#c1915116875)"
+>QA Testing</text>
+<text
+  x="48.000"
+  y="516.400"
+  font-size="8"
+  fill="#888888"
+  font-weight="normal"
+  text-anchor="start"
+  clip-path="url(#c1915116875)"
+>Cross-browser + mobile testing</text>
+
+                <clipPath id="c2217159226">
+  <rect x="271.750" y="486.100" width="51.500" height="44.000"/>
+</clipPath>
+<text
+  x="297.500"
+  y="511.250"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="middle"
+  clip-path="url(#c2217159226)"
+>1</text>
+
+                <clipPath id="c583013454">
+  <rect x="323.250" y="486.100" width="77.250" height="44.000"/>
+</clipPath>
+<text
+  x="392.500"
+  y="511.250"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="end"
+  clip-path="url(#c583013454)"
+>$350.00</text>
+
+                
+                                                        <clipPath id="c498158590">
+  <rect x="400.500" y="486.100" width="72.100" height="44.000"/>
+</clipPath>
+<text
+  x="464.600"
+  y="511.250"
+  font-size="9"
+  fill="#557799"
+  font-weight="normal"
+  text-anchor="end"
+  clip-path="url(#c498158590)"
+>5%</text>
+                
+                <clipPath id="c3765658268">
+  <rect x="472.600" y="486.100" width="82.400" height="44.000"/>
+</clipPath>
+<text
+  x="547.000"
+  y="511.250"
+  font-size="9"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="end"
+  clip-path="url(#c3765658268)"
+>$350.00</text>
+<line
+  x1="40.000"
+  y1="530.100"
+  x2="555.000"
+  y2="530.100"
+  stroke="#eeeeee" stroke-width="0.5"
+/>
+<line
+  x1="40.000"
+  y1="530.100"
+  x2="555.000"
+  y2="530.100"
+  stroke="#cccccc" stroke-width="0.5"
+/>
+
+    
+    
+    <text
+  x="323.250"
+  y="557.928"
+  font-size="9"
+  fill="#444444"
+>Subtotal</text>
+<text
+  x="555.000"
+  y="557.928"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>$3,050.00</text>
+
+            
+                                                <text
+  x="323.250"
+  y="573.528"
+  font-size="9"
+  fill="#cc3333"
+>Early Bird (15%)</text>
+<text
+  x="555.000"
+  y="573.528"
+  font-size="9"
+  fill="#cc3333"
+  font-weight="normal"
+  text-anchor="end"
+>-$457.50</text>
+                                    <text
+  x="323.250"
+  y="589.128"
+  font-size="9"
+  fill="#cc3333"
+>Loyalty (5%)</text>
+<text
+  x="555.000"
+  y="589.128"
+  font-size="9"
+  fill="#cc3333"
+  font-weight="normal"
+  text-anchor="end"
+>-$152.50</text>
+                            
+                            <text
+  x="323.250"
+  y="604.728"
+  font-size="9"
+  fill="#777777"
+>Tax Base</text>
+<text
+  x="555.000"
+  y="604.728"
+  font-size="9"
+  fill="#777777"
+  font-weight="normal"
+  text-anchor="end"
+>$2,440.00</text>
+                                                            <text
+  x="323.250"
+  y="620.328"
+  font-size="9"
+  fill="#557799"
+>VAT (5%)</text>
+<text
+  x="555.000"
+  y="620.328"
+  font-size="9"
+  fill="#557799"
+  font-weight="normal"
+  text-anchor="end"
+>$122.00</text>
+                                                
+            <line
+  x1="323.250"
+  y1="626.100"
+  x2="555.000"
+  y2="626.100"
+  stroke="#333333"
+  stroke-width="0.75"
+/>
+
+            <text
+  x="323.250"
+  y="646.204"
+  font-size="12"
+  fill="#222222"
+>Total</text>
+<text
+  x="555.000"
+  y="646.204"
+  font-size="12"
+  fill="#222222"
+  font-weight="bold"
+  text-anchor="end"
+>$2,562.00</text>
+
+    
+                    <line
+  x1="40.000"
+  y1="684.900"
+  x2="555.000"
+  y2="684.900"
+  stroke="#eeeeee"
+  stroke-width="0.5"
+/>
+                <text
+  x="40.000"
+  y="704.636"
+  font-size="8"
+  fill="#999999"
+  font-weight="normal"
+  text-anchor="start"
+>Net 30 terms. Late payments subject to 1.5% monthly interest.</text>
+</svg>
+</div><div id="sample-4" class="panel"><?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="595"
+     height="842"
+     viewBox="0 0 595 842"
+     font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect width="595" height="842" fill="white"/>
+  <text
+  x="40.000"
+  y="68.392"
+  font-size="26"
+  fill="#7c3aed"
+  font-weight="bold"
+  text-anchor="start"
+>Invoice</text>
+                            <text
+  x="40.000"
+  y="98.228"
+  font-size="9"
+  fill="#888888"
+>Invoice number</text>
+<text
+  x="338.700"
+  y="98.228"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>INV-0101</text>
+                                                    <text
+  x="40.000"
+  y="113.828"
+  font-size="9"
+  fill="#888888"
+>Date of issue</text>
+<text
+  x="338.700"
+  y="113.828"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>April 10, 2026</text>
+
+        <line
+  x1="40.000"
+  y1="143.600"
+  x2="555.000"
+  y2="143.600"
+  stroke="#e0e0e0"
+  stroke-width="0.5"
+/>
+    
+    
+    <text
+  x="40.000"
+  y="172.790"
+  font-size="7.5"
+  fill="#aaaaaa"
+  font-weight="bold"
+  text-anchor="start"
+>FROM</text>
+                            <text
+  x="40.000"
+  y="192.020"
+  font-size="10"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="start"
+>Tech Corp</text>
+                                                    <text
+  x="40.000"
+  y="207.382"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>billing@techcorp.io</text>
+
+        <text
+  x="297.500"
+  y="172.790"
+  font-size="7.5"
+  fill="#aaaaaa"
+  font-weight="bold"
+  text-anchor="start"
+>BILL TO</text>
+                            <text
+  x="297.500"
+  y="192.020"
+  font-size="10"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="start"
+>Startup Inc</text>
+                                                    <text
+  x="297.500"
+  y="207.382"
+  font-size="8.5"
+  fill="#666666"
+  font-weight="normal"
+  text-anchor="start"
+>finance@startup.io</text>
+
+        <line
+  x1="40.000"
+  y1="231.000"
+  x2="555.000"
+  y2="231.000"
+  stroke="#e0e0e0"
+  stroke-width="0.5"
+/>
+    
+    
+        <text
+  x="40.000"
+  y="260.196"
+  font-size="13"
+  fill="#222222"
+  font-weight="bold"
+  text-anchor="start"
+>$1,299.10 due</text>
+
+    
+    
+    <rect
+  x="40.000"
+  y="284.200"
+  width="515.000"
+  height="44"
+  fill="transparent"
+/>
+<text
+  x="48.000"
+  y="313.240"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="start"
+>Description</text>
+<text
+  x="271.750"
+  y="313.240"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="middle"
+>Qty</text>
+<text
+  x="361.600"
+  y="313.240"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="end"
+>Unit Price</text>
+<text
+  x="423.400"
+  y="313.240"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="end"
+>Discount</text>
+<text
+  x="474.900"
+  y="313.240"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="end"
+>Tax</text>
+<text
+  x="547.000"
+  y="313.240"
+  font-size="9"
+  font-weight="bold"
+  fill="#555555"
+  text-anchor="end"
+>Amount</text>
+<line
+  x1="40.000"
+  y1="328.200"
+  x2="555.000"
+  y2="328.200"
+  stroke="#cccccc" stroke-width="0.5"
+/>
+<clipPath id="c1009524111">
+  <rect x="40.000" y="328.200" width="206.000" height="44.000"/>
+</clipPath>
+<text
+  x="48.000"
+  y="346.800"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="start"
+  clip-path="url(#c1009524111)"
+>Software License — Pro</text>
+<text
+  x="48.000"
+  y="358.500"
+  font-size="8"
+  fill="#888888"
+  font-weight="normal"
+  text-anchor="start"
+  clip-path="url(#c1009524111)"
+>Annual subscription, unlimited seats</text>
+
+                <clipPath id="c3692038950">
+  <rect x="246.000" y="328.200" width="51.500" height="44.000"/>
+</clipPath>
+<text
+  x="271.750"
+  y="353.350"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="middle"
+  clip-path="url(#c3692038950)"
+>1</text>
+
+                <clipPath id="c595232634">
+  <rect x="297.500" y="328.200" width="72.100" height="44.000"/>
+</clipPath>
+<text
+  x="361.600"
+  y="353.350"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="end"
+  clip-path="url(#c595232634)"
+>$999.00</text>
+
+                                    <clipPath id="c3939877432">
+  <rect x="369.600" y="328.200" width="61.800" height="44.000"/>
+</clipPath>
+<text
+  x="423.400"
+  y="353.350"
+  font-size="9"
+  fill="#cc3333"
+  font-weight="normal"
+  text-anchor="end"
+  clip-path="url(#c3939877432)"
+>-$99.90</text>
+                
+                                                        <clipPath id="c159428558">
+  <rect x="431.400" y="328.200" width="51.500" height="44.000"/>
+</clipPath>
+<text
+  x="474.900"
+  y="353.350"
+  font-size="9"
+  fill="#557799"
+  font-weight="normal"
+  text-anchor="end"
+  clip-path="url(#c159428558)"
+>20%</text>
+                
+                <clipPath id="c2839152956">
+  <rect x="482.900" y="328.200" width="72.100" height="44.000"/>
+</clipPath>
+<text
+  x="547.000"
+  y="353.350"
+  font-size="9"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="end"
+  clip-path="url(#c2839152956)"
+>$1,078.92</text>
+<line
+  x1="40.000"
+  y1="372.200"
+  x2="555.000"
+  y2="372.200"
+  stroke="#eeeeee" stroke-width="0.5"
+/>
+                    <rect
+  x="40.000"
+  y="372.200"
+  width="515.000"
+  height="44"
+  fill="#f9f9f9"
+/>
+<clipPath id="c107309163">
+  <rect x="40.000" y="372.200" width="206.000" height="44.000"/>
+</clipPath>
+<text
+  x="48.000"
+  y="390.800"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="start"
+  clip-path="url(#c107309163)"
+>Onboarding Package</text>
+<text
+  x="48.000"
+  y="402.500"
+  font-size="8"
+  fill="#888888"
+  font-weight="normal"
+  text-anchor="start"
+  clip-path="url(#c107309163)"
+>Setup, training, and 30-day support</text>
+
+                <clipPath id="c3864624834">
+  <rect x="246.000" y="372.200" width="51.500" height="44.000"/>
+</clipPath>
+<text
+  x="271.750"
+  y="397.350"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="middle"
+  clip-path="url(#c3864624834)"
+>1</text>
+
+                <clipPath id="c422834846">
+  <rect x="297.500" y="372.200" width="72.100" height="44.000"/>
+</clipPath>
+<text
+  x="361.600"
+  y="397.350"
+  font-size="9"
+  fill="#333333"
+  font-weight="normal"
+  text-anchor="end"
+  clip-path="url(#c422834846)"
+>$400.00</text>
+
+                                    <clipPath id="c3499931612">
+  <rect x="369.600" y="372.200" width="61.800" height="44.000"/>
+</clipPath>
+<text
+  x="423.400"
+  y="397.350"
+  font-size="9"
+  fill="#cc3333"
+  font-weight="normal"
+  text-anchor="end"
+  clip-path="url(#c3499931612)"
+></text>
+                
+                                                        <clipPath id="c868866602">
+  <rect x="431.400" y="372.200" width="51.500" height="44.000"/>
+</clipPath>
+<text
+  x="474.900"
+  y="397.350"
+  font-size="9"
+  fill="#557799"
+  font-weight="normal"
+  text-anchor="end"
+  clip-path="url(#c868866602)"
+>20%</text>
+                
+                <clipPath id="c2473819352">
+  <rect x="482.900" y="372.200" width="72.100" height="44.000"/>
+</clipPath>
+<text
+  x="547.000"
+  y="397.350"
+  font-size="9"
+  fill="#333333"
+  font-weight="bold"
+  text-anchor="end"
+  clip-path="url(#c2473819352)"
+>$480.00</text>
+<line
+  x1="40.000"
+  y1="416.200"
+  x2="555.000"
+  y2="416.200"
+  stroke="#eeeeee" stroke-width="0.5"
+/>
+<line
+  x1="40.000"
+  y1="416.200"
+  x2="555.000"
+  y2="416.200"
+  stroke="#cccccc" stroke-width="0.5"
+/>
+
+    
+    
+    <text
+  x="323.250"
+  y="444.028"
+  font-size="9"
+  fill="#444444"
+>Subtotal</text>
+<text
+  x="555.000"
+  y="444.028"
+  font-size="9"
+  fill="#444444"
+  font-weight="normal"
+  text-anchor="end"
+>$1,399.00</text>
+
+                            <text
+  x="323.250"
+  y="459.628"
+  font-size="9"
+  fill="#cc3333"
+>Item Discounts</text>
+<text
+  x="555.000"
+  y="459.628"
+  font-size="9"
+  fill="#cc3333"
+  font-weight="normal"
+  text-anchor="end"
+>-$99.90</text>
+            
+                                        
+                            <text
+  x="323.250"
+  y="475.228"
+  font-size="9"
+  fill="#777777"
+>Tax Base</text>
+<text
+  x="555.000"
+  y="475.228"
+  font-size="9"
+  fill="#777777"
+  font-weight="normal"
+  text-anchor="end"
+>$1,299.10</text>
+                                                                
+            <line
+  x1="323.250"
+  y1="481.000"
+  x2="555.000"
+  y2="481.000"
+  stroke="#333333"
+  stroke-width="0.75"
+/>
+
+            <text
+  x="323.250"
+  y="501.104"
+  font-size="12"
+  fill="#222222"
+>Total</text>
+<text
+  x="555.000"
+  y="501.104"
+  font-size="12"
+  fill="#222222"
+  font-weight="bold"
+  text-anchor="end"
+>$1,299.10</text>
+</svg>
+</div></div>
+<script>
+function show(id, btn) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+</script>
+</body>
+</html>

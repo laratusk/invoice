@@ -1,0 +1,21 @@
+# Dependencies
+/vendor
+
+# Composer
+composer.lock
+
+# Test output
+/tests/output
+
+# Cache
+/.phpunit.cache
+/.php-cs-fixer.cache
+
+# IDE
+/.idea
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
