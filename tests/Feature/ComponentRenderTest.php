@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
+use Illuminate\Support\Facades\Storage;
 use Laratusk\Invoice\Data\InvoiceItem;
 use Laratusk\Invoice\Data\Seller;
 use Laratusk\Invoice\Invoice;
-use Laratusk\Invoice\Layout\LayoutContext;
 use Laratusk\Invoice\Templates\AbstractTemplate;
 
 // ── Image component ───────────────────────────────────────────────────────────
@@ -116,16 +116,16 @@ it('custom template extending AbstractTemplate renders valid SVG', function (): 
 // ── saveSvg / savePdf ─────────────────────────────────────────────────────────
 
 it('saveSvg writes SVG content to disk', function (): void {
-    \Illuminate\Support\Facades\Storage::fake('local');
+    Storage::fake('local');
 
     Invoice::make()
         ->number('INV-SAVE-001')
         ->addItem(InvoiceItem::make()->name('Item')->unitPrice(100))
         ->saveSvg('local', 'invoices/test.svg');
 
-    \Illuminate\Support\Facades\Storage::disk('local')->assertExists('invoices/test.svg');
+    Storage::disk('local')->assertExists('invoices/test.svg');
 
-    $content = \Illuminate\Support\Facades\Storage::disk('local')->get('invoices/test.svg');
+    $content = Storage::disk('local')->get('invoices/test.svg');
     expect($content)->toContain('<svg');
 });
 

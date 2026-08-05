@@ -12,6 +12,7 @@ use Laratusk\Invoice\Data\Tax;
 use Laratusk\Invoice\Enums\DiscountType;
 use Laratusk\Invoice\Enums\InvoiceStatus;
 use Laratusk\Invoice\Invoice;
+use Laratusk\Invoice\Templates\DefaultTemplate;
 
 function buildSampleInvoice(): Invoice
 {
@@ -177,7 +178,7 @@ it('renders multiple taxes in summary and item column', function (): void {
 
 it('renders custom column labels in DefaultTemplate', function (): void {
     $svg = Invoice::make()
-        ->template(new \Laratusk\Invoice\Templates\DefaultTemplate(
+        ->template(new DefaultTemplate(
             descriptionLabel: 'Beschreibung',
             qtyLabel: 'Menge',
             unitPriceLabel: 'Einzelpreis',
